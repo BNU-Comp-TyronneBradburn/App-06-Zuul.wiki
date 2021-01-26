@@ -49,6 +49,12 @@ Each member of the team must produce at least 10 Black Box tests and a minimum o
 |:---:|-----|------|------|------|------|
 | 01|
 | 01|
+| 01|
+| 01|
+| 01|
+| 01|
+| 01|
+| 01|
 Game Walkthroughs (Testing 40% of total)
 
 To test the game each member of the team must produce one example walkthrough of playing the game such as the one shown below. These walkthroughs should include
