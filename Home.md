@@ -34,12 +34,23 @@ Out game will consist of 12 rooms based on the classic Colossal Cave Adventure a
 2.  The ball can't be picked up without having a tennis racquet.
 
 # Software Design
+
 **UML Use Case Diagram (20 Marks for 10 use cases)**
+
 The student should add a use case diagram summarising the functionality of the game Use Case Diagram.
 
+![](https://am3pap003files.storage.live.com/y4mqu7tZHpal807qgW7hUzR_NddgHdWQfb2XvBA1tbwcKktR34KIz8Wuu9ALw5HaSZIRs4hzmtrhvt6qWtMJvG-CEUQieKd1D_2aNM8t2vfIg6LcVUtdJ2l-iscPzmlIX2AQg4wf2xasdvknCAu6JEzLxF5TMQqQIEimJEOmzBwCWh_Zjq2Ehg1kYWnbfQblC6w?width=1226&height=714&cropmode=none)
+
+
 **UML Class Diagram (20 marks for 10 classes)**
+
 The student should replace this class diagram with a class diagram of their completed game The design must be an extension of this basic design.
-Basic Design *The student should include a more detailed Class Diagram *
+Basic Design 
+
+*The student should include a more detailed Class Diagram *
+
+![](https://am3pap003files.storage.live.com/y4m99xNcPpEQ9JTpFFKkw1dBF7aSqCzT4x-uAhf9gnCmlT_jHtvvCm-_7Q1-JOFYd7LzDCForLVXJUFDgY06y0sO54hsp_DTPfXIbinbaMhW_pM07570tgI7JzkpocWdAUVS2cWd2GSPD_YSP5Ks8mYGm-1SAamyITxZ_9JkErfF3aQZyXeYV2qsoqWlr7bwsmR?width=1258&height=746&cropmode=none)
+
 
 # Black Box Testing (40 marks for 20 Black Box Tests)
 
@@ -82,7 +93,9 @@ To test the game each member of the team must produce one example walkthrough of
     Using each command word
     Updating the player status and score
 
+[Test 1 - Contains all the tests but winning the game](https://github.com/BNU-Comp-TyronneBradburn/App-06-Zuul/blob/main/BlueJ-App06/Test-Game%20lost.txt)
 
+[Test 2 - Winning the Game](https://github.com/BNU-Comp-TyronneBradburn/App-06-Zuul/blob/main/BlueJ-App06/Test%202%20Winning%20the%20game)
 
 # Programming Issues (20 marks for 10 issues)
 Each member of the team must have posted at least 3 issues and a total of 10 issues.
