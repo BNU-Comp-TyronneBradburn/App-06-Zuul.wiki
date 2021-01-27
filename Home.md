@@ -47,30 +47,64 @@ Each member of the team must produce at least 10 Black Box tests and a minimum o
 
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01|
-| 01|
-| 01|
-| 01|
-| 01|
-| 01|
-| 01|
-| 01|
-Game Walkthroughs (Testing 40% of total)
+| 01|north from origin|"go north" from origin|The player will go to the next room|The player goes to the next room| 
+| 02|south from room|"go south" from room|The player will move back to the origin room|The player goes to the original room| 
+| 03|west from origin|"go west" from origin|The player will move west|The player goes to the room that is west|
+| 04|east from origin|"go west" from origin|The player will move east|The player moves to the room that is east|
+| 05|pickup key|"take key"|The player takes the item|key is taken|
+| 06|pickup chalice|"take chalice"|The player takes the item|chalice is taken|
+| 07|pickup gold bars|"take gold bars"|The player takes the item|gold bars is taken|
+| 08|pickup sword|"take sword"|The player takes the item|sword is taken|
+| 09|pickup shield|"take shield|The player takes the item|shield is taken|
+| 10|pickup armor|"take armor"|The player takes the item|armor is taken|
+| 11|pickup bottle|"take bottle"|The player takes the item|bottle is taken|
+| 12|pickup tourch|"take torch"|The player takes the item|torch is taken|
+| 13|pickup coins|"take coins"|The player takes the item|coins is taken|
+| 14|pickup diamond|"take diamond"|The player takes the item|diamond is taken|
+| 15|pickup ruby|"take ruby"|The player takes the item|ruby is taken|
+| 14|unlock a door with key|"unlock door"|the player unlocks the door and moves to the next room|The player unlocks the door and moves|
+| 15|check time|"time"|the game will display the timer|the game shows the time remaining|
+| 16|reach the exit|go north from coin room|the player will reach the exit and win|the player reaches the exit and wins|
+| 17|run out of time|"go north" to any room|the game will display that "you ran out of time" and ends|game ends and displays "you ran out of time"|
+| 18|wrong direction|"go south" from oringin|no exit message|the game will display "there is no door"
+| 19|pick up with no item in room|"take item" in a room with no item|item is not avaiable|item is nor avaiable|
+| 20|unlock a door without key|"go north" from corrindor|you cant unlock the door without the key|you cant unlock the key without the key|
+
+# Game Walkthroughs (Testing 40% of total)
 
 To test the game each member of the team must produce one example walkthrough of playing the game such as the one shown below. These walkthroughs should include
 
     Going into each of the rooms
     Winning the game
-    Loosing the game
+    Losing the game
     Picking up each item
     Using each item
     Using each command word
     Updating the player status and score
 
-Example Game
-Programming Issues (20 marks for 10 issues)
 
-Each member of the team must have posted at least 3 issues and a total of 10 issues
-Application Evaluation (10 Marks for 5 improvements)
+
+# Programming Issues (20 marks for 10 issues)
+Each member of the team must have posted at least 3 issues and a total of 10 issues.
+
+* A win condition where the player enters the last room the game will automatically end the game
+* Health that will decrease 
+* Energy that will decrease will when moving to rooms
+* Activating traps when the player enters the room and the player takes damage
+* Checking inventory
+* Adding an inventory
+* Add an extra character to fight
+* prints the timer when the player does an action 
+* End the game when health drops to 0 
+* A way to recover health   
+
+# Application Evaluation (10 Marks for 5 improvements)
 
 An evaluation with list of at least 5 ways the game can be improved or extended.
+
+* Add a fight 
+* Add some traps
+* A way to teleport
+* A way to lose Score
+* A way to check Inventory 
+
